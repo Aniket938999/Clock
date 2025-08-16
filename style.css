@@ -1,0 +1,34 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main_container{
+    height: 100vh;
+    background-color: #0D0C1D;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.banner{
+    color: white;
+    font-size: 5rem;
+    font-weight: bolder;
+}
+
+
+.clock{
+    width: 35rem;
+    height: 10rem;
+    background-color: #161B33;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 5rem;
+    font-weight: 900;
+    font-family:'Courier New', Courier, monospace;
+}
